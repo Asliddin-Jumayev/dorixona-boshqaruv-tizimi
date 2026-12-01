@@ -12,11 +12,11 @@ def seed_database(db: Session, hash_password_fn) -> None:
 
     users = [
         models.User(
-            first_name="Ahroriddin",
-            last_name="Yorqulov",
+            first_name="Asliddin",
+            last_name="Jumayev",
             user_type=models.UserType.PHARMACY_MANAGER,
-            email="ahroriddinyorqulov@gmail.com",
-            password=hash_password_fn("ahror1331"),
+            email="jumayevasliddin@gmail.com",
+            password=hash_password_fn("asl1dd1n"),
             is_locked_out=False,
             is_deleted=False,
         ),
