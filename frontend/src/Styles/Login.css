@@ -1,0 +1,5 @@
+/* Styles for login and first-password pages */
+[data-theme="dark"] body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}

@@ -1,0 +1,39 @@
+/* Global stylesheet harmonized with MUI Light & Dark themes */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --main-color: #0d9488;
+  --accent-color: #0f766e;
+  --secondary-color: #64748b;
+  --background-color: #f8fafc;
+  --surface-color: #ffffff;
+  --error-color: #dc2626;
+  --text-color: #0f172a;
+  --border-color: rgba(15, 23, 42, 0.12);
+}
+
+[data-theme="dark"] {
+  --main-color: #14b8a6;
+  --accent-color: #2dd4bf;
+  --secondary-color: #94a3b8;
+  --background-color: #0b1120;
+  --surface-color: #111827;
+  --error-color: #f87171;
+  --text-color: #f1f5f9;
+  --border-color: rgba(148, 163, 184, 0.18);
+}
+
+body {
+  font-family: "Inter", "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color);
+  font-weight: 700;
+}
+
+.error-text {
+  color: var(--error-color) !important;
+}
